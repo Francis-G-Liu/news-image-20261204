@@ -5,8 +5,11 @@
 [![reward](https://make.fun/badge/news-image-20261204/Francis-G-Liu/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 The World in One Day: one 1024×1024 front-page infographic summing up Friday
-4 December 2026 world news in 22 stories, drawn by a dependency-free Node
-program with its own PNG encoder, drawing primitives and stroke typeface.
+4 December 2026 world news in 30 sourced stories, drawn by a
+dependency-free Node program with its own PNG encoder, drawing primitives,
+stroke typeface, map, charts and illustrations. This is the third edition
+(r3): denser than r2, with a Hormuz hero panel, a day-in-numbers chart, a
+world map strip and a news wire ticker.
 
 ## Run it
 
@@ -21,73 +24,62 @@ that output.
 
 ## What the image shows
 
-- **Headline — AI boom blinks:** OpenAI's annualised revenue stalls at about
-  $50bn, roughly 20% below its internal target (WSJ); Nvidia falls about 8%
-  after a bruising Senate hearing; AI stocks slide worldwide and Bitcoin
-  plunges on a post-quantum encryption warning.
-- **Kyiv, Ukraine:** a Russian hit kills at least 4 at a Kyiv shopping centre
-  on a third day of strikes; the UN counts 33 civilians dead and 217 wounded
-  in three days.
-- **Gaza:** a US-led stabilisation force of 500 is to deploy within 60 days,
-  starting in Rafah; floods swamp about 20,000 tents and a boy aged 5 drowns.
-- **Washington:** US payrolls drop 6,000 in November against +90,000 expected;
-  unemployment 4.0%; the Federal Reserve meets 8–9 December.
-- **Moscow · London · Paris:** the Kremlin's Macron–Burnham call transcript is
-  branded a forgery; an explosion at the Sarov nuclear centre kills 5, with
-  radiation said to be normal.
-- **Geneva:** the WMO says the current El Niño is the strongest on record
-  since 1950, peaking in December–January; November tops 2°C above
-  pre-industrial levels.
-- **Asia-Pacific:** South Korea cuts ex-president Yoon's sentence from 30 to
-  23 years; Sara Duterte takes the stand at her impeachment trial; militants
-  storm a Canadian-run mine in Pakistan, killing 5 and seizing hostages; TSMC
-  adds $100bn to its Arizona buildout.
-- **Twelve more:** Beirut, Baghdad, Havana, Yemen/Saudi Arabia, Yangon,
-  Banjul, Port Moresby, Paris, Maputo, Brussels, Washington (Bolton) and
-  Abu Dhabi/Manchester (F1 and football).
-- **Markets:** Bitcoin −12% to below $52,000 (a two-year low); oil about $84;
-  gold about $3,690.
-- **Coming up:** The Gambia votes 5 Dec; Eisenkot's deadline 6 Dec; the Fed
-  8–9 Dec; the G20 in Miami 14–15 Dec.
+- **Headline — Strait of Hormuz:** a US F-16 goes down near Hormuz and its
+  pilot is rescued (Reuters); whether it was shot down is unclear. Tankers
+  face gunfire and mines as oil keeps flowing.
+- **Papua, Indonesia:** unrest death toll rises to 62, with 69 injured and
+  about 11,000 displaced; 39 deaths in Wamena (police/AP).
+- **Ukraine and Russia:** Russian strikes kill at least 11 in a day; Kyiv
+  claims a record 68,104 Russian losses in November for under 20 sq km
+  gained (unverified); a blast at the Sarov nuclear centre kills 5 with
+  radiation said to be normal; London and Paris brand a Kremlin
+  Burnham–Macron call transcript a forgery.
+- **Middle East:** a 500-strong stabilisation force readies for Gaza;
+  floods swamp 20,000 tents and a boy aged 5 dies; Beirut roads are
+  blocked and soldiers wounded; Sadr fills Baghdad's Tahrir Square;
+  Eisenkot nears a government without Netanyahu; a Houthi strike kills
+  Syria's navy chief.
+- **Americas, money and tech:** US payrolls fall 6,000 in November with
+  unemployment at 4.0%; Trump defends the Iran war at the Reagan Library
+  and backs Nvidia chief Jensen Huang; Anthropic joins the Nasdaq-100;
+  Ford recalls about 700,000 vehicles; leaflets rain over Havana;
+  Edmundo Gonzalez returns to Venezuela; a cartel drone-bomb video grips
+  Mexico; euro-area inflation is seen easing to 3.7%.
+- **Asia-Pacific, Africa and the planet:** Yoon's sentence is cut from 30
+  to 23 years; Sara Duterte testifies; Myanmar monks protest the ICJ
+  ruling; Papua New Guinea votes 81–25 against Bougainville independence;
+  Gambians ready their marbles for Saturday's vote; France sends six
+  people home after 134 years; November passes 2°C warming at about
+  +2.05°C; Sydney bakes at 39°C under fire bans; 75 states urge human
+  control of nuclear weapons.
+- **The wire:** Europe's shadow-fleet clampdown, Iran's sanctions summit,
+  Thames Water, Italy's strike, England flu, Senegal/TikTok, Sudan,
+  Hershey, encryption and UK ransom plans, plus coming dates.
 
-Casualty figures are as reported on the day; where a figure comes from one
-side or one authority, the image attributes it (e.g. "UN:").
+Casualty and war claims are attributed on the image as reported.
 
 ## Sources (all 4 December 2026 unless noted)
 
-- Reuters: TSMC's additional $100bn US investment; EU anti-subsidy duties on
-  Chinese tyres and paper; Mozambique–Paris Club debt-relief talks; Christine
-  Lagarde elected World Economic Forum chair; Canada's Ivey PMI; Israel
-  strikes armed suspects in southern Syria; Trump on Putin and the G20;
-  Sarov nuclear-centre deaths (with BBC).
-- AP: Houthi strike kills Syria's navy commander and three officers (via
-  Just Security's Early Edition, 4 Dec); Democrats' 260th House seat.
+- Reuters: US F-16 down near Hormuz, pilot rescued; Senegal asks TikTok
+  to remove deadly boat-crossing content.
+- AP: Papua toll (with police); Sarov deaths (with BBC); Lebanon road
+  closures; Houthi strike kills Syria's navy commander; Trump at the
+  Reagan Library; Havana leaflet flight; Mexico drone-bombing video; UN
+  nuclear human-control call; shadow-fleet clampdown.
 - BBC News: US jobs fall 6,000 in November; Trump defends Jensen Huang;
   five dead at the Sarov nuclear centre.
-- Al Jazeera: Ukraine's claimed Russian losses and civilian toll; the Gaza
-  stabilisation force; Beirut attack on Lebanese soldiers; Sadr's Baghdad
+- Al Jazeera: Gaza stabilisation force; Beirut attack; Sadr's Baghdad
   prayer; Yoon sentence cut (via Yonhap); Sara Duterte takes the stand;
   Myanmar protests; The Gambia's marble voting; France returns Amazonian
-  remains; Gaza flooding and aid restrictions.
-- CNN: militants storm a Canadian-run mine in Pakistan; Cuba scrambles a jet
-  after leaflet drop; John Bolton sentenced; Fort Hood execution set.
-- Wall Street Journal: OpenAI revenue stalls at $50bn, about 20% below
-  target; Rubio tells NATO Russia is not serious about a Ukraine peace deal.
-- WMO (3–4 Dec): record-breaking El Niño to last until at least March 2027,
-  strongest since 1950, Pacific about 3.6°C above normal.
-- Principia, 4 Dec edition: Kyiv shopping-centre strike; Gaza floods kill a
-  five-year-old and damage 20,000 tents; Eisenkot nears forming a government;
-  world average temperature passes 2°C in November; eight tech giants urge a
-  faster encryption upgrade; Ford recall; Thames Water debt.
-- Journal of Occurrences, World Brief 4 Dec: jobs, Ukraine/Sarov, Gaza force,
-  Beirut/Baghdad, Seoul, Manila, Yangon, Banjul, Port Moresby, Paris.
-- Market reporting, 4 Dec: Investopedia, SiliconANGLE, Morningstar/Dow
-  Jones, InvestMacro and Amber Markets for the AI selloff (Nvidia about −8%,
-  Oracle about −9%, CoreWeave about −12%), Bitcoin below $52,000, oil about
-  $84, gold about $3,690, and the dollar at a 21-month high.
-- Sport, 4 Dec: RacingNews365 (Norris tops Abu Dhabi FP2); Daily Summary of
-  Sports (Haaland's 178th Manchester City goal in a 2–0 win over Leeds;
-  Güler's free kick ends Real Madrid's 129-match LaLiga drought).
+  remains.
+- France 24: Eisenkot nears forming a government; The Gambia.
+- RNZ: Papua New Guinea votes against Bougainville ratification.
+- Eurostat: euro-area November inflation expected at 3.7%.
+- Copernicus (preliminary): November about +2.05°C, first month past 2°C.
+- Nasdaq: Anthropic joins the Nasdaq-100 on 21 December.
+- Principia and Journal of Occurrences, 4 Dec editions, and the Boston
+  Report evening briefing, 4 Dec: cross-checks for Kyiv strikes, Gaza
+  floods, Ford recall and the day's running order.
 
 ## Files
 
